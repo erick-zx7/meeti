@@ -1,0 +1,12 @@
+@use 'base/variables' as v;
+@use 'base/mixins' as m;
+
+.footer {
+    padding: 2rem 0;
+
+    &__copyright {
+        text-align: center;
+        font-size: 1.4rem;
+        margin: 2rem 0 0 0;
+    }
+}

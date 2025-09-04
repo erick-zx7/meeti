@@ -1,0 +1,19 @@
+@use 'base/variables' as v;
+@use 'base/mixins' as m;
+
+.meeti {
+    &__heading {
+        @include m.heading;
+    }
+
+    &__grid {
+        margin-top: 5rem;
+
+        @include m.grid(1, 2rem);
+        
+        @include m.tablet { 
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+        }
+    }
+}
